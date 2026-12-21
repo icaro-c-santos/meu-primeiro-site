@@ -4,7 +4,17 @@ Um site bem simples para praticar o fluxo do Git: **branch → commit → push �
 
 ## Como ver o site
 
-Abra o arquivo `index.html` no navegador (dois cliques nele já funciona).
+### No ar
+
+O site está publicado na internet pelo GitHub Pages. Para acessar, abra este endereço no computador ou no celular:
+
+**https://icaro-c-santos.github.io/meu-primeiro-site/**
+
+Ele mostra o que está na branch `main` deste repositório. Por isso, a sua mudança só aparece lá **depois do merge** do pull request. A atualização costuma levar alguns minutos; se ainda aparecer a versão antiga, recarregue a página com `Ctrl + F5`.
+
+### No seu computador
+
+Abra o arquivo `index.html` no navegador (dois cliques nele já funciona). Use esta opção para conferir a sua mudança **antes** de abrir o pull request.
 
 ## Como fazer cada tarefa
 
